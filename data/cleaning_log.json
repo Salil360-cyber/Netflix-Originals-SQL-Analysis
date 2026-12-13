@@ -1,0 +1,17 @@
+{
+  "raw_rows": 584,
+  "raw_genres": 19,
+  "titles_fixed_by_hand": {
+    "2024-08-15 00:00:00": "15 August",
+    "1922": "1922",
+    "2024-07-22 00:00:00": "22 July"
+  },
+  "titles_with_extra_spaces_trimmed": 1,
+  "dates_swapped_back": 207,
+  "dates_already_text_ddmmyyyy": 377,
+  "clean_rows": 584,
+  "premiere_date_min_max": [
+    "2014-12-13",
+    "2021-10-05"
+  ]
+}

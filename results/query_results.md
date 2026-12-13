@@ -1,6 +1,6 @@
 # Expected results
 
-Row counts and values below were produced by running `sql/04_analysis_queries.sql` and `sql/05_bonus_analysis.sql` and checked against an independent pandas calculation (all 17 queries match).
+Row counts and values below were produced by running `sql/postgresql/04_analysis_queries.sql` and `sql/postgresql/05_bonus_analysis.sql` and checked against an independent pandas calculation (all 17 queries match).
 Long results show the first rows only.
 
 ## Q1. What are the average IMDb scores for each genre of Netflix Originals?

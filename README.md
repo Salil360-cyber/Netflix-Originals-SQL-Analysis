@@ -6,6 +6,8 @@ subqueries and window functions (`RANK`, `ROW_NUMBER`, `LAG`).
 
 ![Overview](docs/netflix_overview.png)
 
+> **How this was built:** with AI assistance. AI tools (such as Claude, ChatGPT or Gemini) helped with the code, formulas, data and documentation. Author: Salil Gokhale.
+
 ## Data
 
 | File | Rows | Columns |
